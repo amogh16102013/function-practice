@@ -172,3 +172,111 @@
 
 
 
+# def add(a, b):
+#     print(a+b)
+#     return a+b
+# def multiply(x, y):
+#     first = add(x, y)
+#     print(first*first)    
+# multiply(3, 4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# def sub(a, b):
+#     print(a-b)
+#     return a-b
+# def square(x, y):
+#     z = sub(x, y)
+#     print(z**2)
+# square(5, 2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# def greet():
+#     print("hello")
+# greet()
+# def morning(name:str):
+#     greet()
+#     print(f"good morning {name}")
+# morning("Jack")
+
+
+# def night():
+#     name = input("What is your name?\n")
+#     print(f"good night {name}")
+# night()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import random
+def comparison(b:int)->str:
+    a = random.randint(0, 100)
+    print(f"the number was {a}")
+    if b > a:
+        return "too high"
+    elif b < a:
+        return "too low"
+    else:
+        return "equal"
+    
+def ask():
+    number = int(input("choose a number from 0 - 100\n"))
+    guess = comparison(number)
+    print(guess)
+ask()
